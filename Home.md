@@ -1,9 +1,4 @@
-
-***
-
 # Thor
-
-***
 
 **Thor** es un brazo robótico de 6 grados de libertad Open Source e imprimible.
 
