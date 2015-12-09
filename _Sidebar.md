@@ -4,7 +4,7 @@
 * FAQ
 * Contact
 
-**Hardware design**
+### Hardware design
 
 * Base
 * Articulation 1
