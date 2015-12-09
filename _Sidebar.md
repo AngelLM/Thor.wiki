@@ -1,4 +1,4 @@
-**Basics**
+# Basics
 
 * [Home](https://github.com/bqlabs/Thor/wiki)
 * FAQ
