@@ -6,7 +6,7 @@
 
 ### Hardware design
 
-* Base
+* [Base](https://github.com/bqlabs/Thor/wiki/Base)
 * Articulation 1
 * Articulation 2
 * Articulation 3
