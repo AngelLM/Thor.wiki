@@ -1,9 +1,9 @@
 # Articulation 1
 Esta articulación realiza un movimiento radial. El conjunto se compone de cinco piezas distintas: 
-* [Anclaje del motor](https://github.com/bqlabs/Thor/wiki/_new#anclaje-del-motor)
-* [Piñón del motor y plato de engranajes](https://github.com/bqlabs/Thor/wiki/_new#pi%C3%B1on-del-motor-y-plato-de-engranajes)
-* Anclaje del cuerpo
-* Cuerpo de la articulación
+* [Anclaje del motor](https://github.com/bqlabs/Thor/wiki/Articulation-1#anclaje-del-motor)
+* [Piñón del motor y plato de engranajes](https://github.com/bqlabs/Thor/wiki/Articulation-1#pi%C3%B1on-del-motor-y-plato-de-engranajes)
+* [Anclaje del cuerpo](https://github.com/bqlabs/Thor/wiki/Articulation-1#anclaje-del-cuerpo)
+* [Cuerpo de la articulación](https://github.com/bqlabs/Thor/wiki/Articulation-1#cuerpo-de-la-articulacion)
 
 ![Base - General view](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art1-general.png)
 
@@ -46,7 +46,7 @@ Su diseño permite que la parte inferior de la pieza encaje en el anillo interio
 | ------------- | ------------- |
 | ![Art1Body - General View 1](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art1Body-transp.png)      | ![Art1Body - General View 2](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art1Body-transp2.png)   |
 
-## Cuerpo
+## Cuerpo de la articulación
 El cuerpo de la primera articulación tiene la función de alojar los motores de la segunda y tercera articulación, así como definir el eje de giro de la segunda articulación.
 
 Esta pieza se ancla a la anterior haciendo coincidir la geometría de los anclajes con la geometría interior de la pieza e introduciendo 4 tornillos de métrica 3 en los agujeros pasantes dispuestos para ello. 
