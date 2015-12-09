@@ -3,7 +3,7 @@ Esta articulación realiza un movimiento radial. El conjunto se compone de cinco
 * [Anclaje del motor](https://github.com/bqlabs/Thor/wiki/Articulation-1#anclaje-del-motor)
 * [Piñón del motor y plato de engranajes](https://github.com/bqlabs/Thor/wiki/Articulation-1#pi%C3%B1on-del-motor-y-plato-de-engranajes)
 * [Anclaje del cuerpo](https://github.com/bqlabs/Thor/wiki/Articulation-1#anclaje-del-cuerpo)
-* [Cuerpo de la articulación](https://github.com/bqlabs/Thor/wiki/Articulation-1#cuerpo-de-la-articulacion)
+* [Cuerpo de la articulación](https://github.com/bqlabs/Thor/wiki/Articulation-1#cuerpo-de-la-articulaci%C3%B3n)
 
 ![Base - General view](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art1-general.png)
 
