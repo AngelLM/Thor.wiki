@@ -16,7 +16,7 @@ Esta articulación realiza un movimiento axial. El conjunto se compone de trece 
 ## Cuerpo A
 Esta pieza es la que recibe el movimiento del motor de la segunda articulación. Su función es alojar la correa que transmite el movimiento del motor de la tercera articulación, servir de tensor para ella y, junto al cuerpo B, establecer los puntos de apoyo para el eje de la tercera articulación.
 
-| Vista Perspectiva        | Vista Planta           |
+| Vista Perspectiva        | Vista Lateral           |
 | ------------- | ------------- |
 | ![Art2BodyA - General View](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art2BodyA-general.png)      | ![Art2BodyA - Side View](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art2BodyA-side.png)   |
 
@@ -29,7 +29,7 @@ Por último, en la parte central se han situado unos puntos de apoyo para la tap
 ## Tapa fija del cuerpo A
 La función de esta pieza es ocultar el interior del cuerpo A correspondiente a la zona del engranaje interior.
 
-| Vista Perspectiva        | Vista Planta           |
+| Vista Perspectiva        | Vista Lateral           |
 | ------------- | ------------- |
 | ![Art2BodyACover1 - General View](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art2BodyACover1-general.png)      | ![Art2BodyACover1 - Side View](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art2BodyACover1-side.png)   |
 
