@@ -1,11 +1,9 @@
 ### Basics
-
 * [Home](https://github.com/bqlabs/Thor/wiki)
 * FAQ
 * Contact
 
 ### Hardware design
-
 * [Base](https://github.com/bqlabs/Thor/wiki/Base)
 * [Articulation 1](https://github.com/bqlabs/Thor/wiki/Articulation-1)
 * [Articulation 2](https://github.com/bqlabs/Thor/wiki/Articulation-2)
