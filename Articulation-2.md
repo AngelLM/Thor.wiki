@@ -69,7 +69,7 @@ Tanto en la parte superior como en la parte inferior se ha diseñado un saliente
 En la parte inferior se ha diseñado una abertura en forma de media luna, que permite el acceso al anclaje de los muelles durante el montaje. Para fijar la tapa en esta pieza se han diseñado tres puntos de anclaje con un agujero pasante de 3 mm de diámetro y un alojamiento para tres tuercas de métrica 3.
 Además, se han diseñado en el interior de la pieza unas guías por donde se introducirá el cableado para que éste no se enrede ni quede atascado.
 
-## Cobertura Cuerpo B
+## Cobertura del cuerpo B
 Esta pieza tapa la cara interna de la pieza del cuerpo B, ocultando el cableado y evitando posibles atrapamientos de dedos durante el movimiento de la articulación.
 
 | Vista Perspectiva        | Vista Perfil           |
@@ -80,7 +80,7 @@ La forma de esta pieza permite que pueda ser encajada en la del cuerpo B.
 Posee dos agujeros pasantes de 60 mm de diámetro tanto en la parte superior como en la inferior, cuya función es el paso del cableado.
 Para la fijación de esta pieza en la del cuerpo B se han diseñado 6 agujeros pasante de 3 mm de diámetro, de los cuales el superior y el inferior tienen un rebaje que permite alojar la cabeza cilíndrica del tornillo. La tapa se fija de manera directa con 2 tornillos de métrica 3 introducidos en los agujeros superior e inferior. Además, la tapa se fija mediante los cuatro agujeros centrales, por donde pasan cuatro tornillos de métrica 3 desde el cuerpo A hasta la pieza de unión.
 
-## Ventana Cuerpo B
+## Ventana del cuerpo B
 Esta pieza cierra la parte externa de la pieza del cuerpo B, evitando que se vea el interior de la misma.
 
 | Vista Perspectiva        | Vista Perfil           |
@@ -88,3 +88,35 @@ Esta pieza cierra la parte externa de la pieza del cuerpo B, evitando que se vea
 | ![Art2BodyBWindow - General View](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art2BodyBWindow-general.png)      | ![Art2BodyBWindow - Side View](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art2BodyBWindow-side.png)   |
 
 La forma de esta pieza permite que pueda ser encajada en la del cuerpo B. Posee tres agujeros pasantes de 3 mm de diámetro con rebaje en el lateral exterior para el paso del tornillo de métrica 3 y el alojamiento de la cabeza cilíndrica.
+
+## Pieza de unión
+Esta pieza se encarga de unir los conjuntos del cuerpo A y B.
+
+| Vista Perspectiva        | Vista Perfil           |
+| ------------- | ------------- |
+| ![Art2Union- General View](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art2Union-general.png)      | ![Art2Union - Side View](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art2Union-side.png)   |
+
+Su forma y posición permite que la segunda articulación pueda girar respecto a su eje sin que exista colisión entre esta pieza y a del cuerpo de la primera articulación.
+Cuenta con ocho agujeros ciegos, cuatro en cada lateral de la pieza, cada uno con su alojamiento para una tuerca de métrica 3. Estos huecos permiten el anclaje de los conjuntos del cuerpo A y B desde el exterior de éstas.
+Se han diseñado 4 puntos de anclaje en cada lateral para asegurar una unión rígida.
+
+## Piñón del motor
+El piñón del motor se encarga de transmitir el movimiento del motor a la segunda articulación, engranando sobre el engranaje interno de la pieza del cuerpo A.
+
+| Vista Perspectiva        | Vista Planta           |
+| ------------- | ------------- |
+| ![Art2MotorGear - General View](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art2MotorGear-general.png)      | ![Art2MotorGear - Top View](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art2MotorGear-top.png)   |
+
+Esta pieza es muy similar a la utilizada para transmitir el movimiento en la base, a diferencia del diámetro del agujero pasante por el que se introduce el eje del motor. Para que pueda ser introducido el eje del motor con la reductora acoplada, el diámetro del agujero pasante es de 8 mm.
+Como consecuencia de la ampliación del diámetro del agujero interno, el alojamiento de la tuerca de métrica 3 se ha desplazado ligeramente hacia el exterior de la pieza.
+El piñón cuenta con diez dientes helicoidales de módulo 2. El conjunto plato-piñón tiene una relación de transmisión de 5. Si a ello se le añade la relación de transmisión del motor con reductora (5,2) se tiene una relación de transmisión para todo el conjunto de esta articulación de 26.
+
+## Tensores y poleas
+Estas piezas sirven para tensar la correa que transmite el movimiento de la tercera articulación.
+
+Los tensores están diseñados para que encajen y se deslicen por las guías de cola de milano.
+Cada uno de los tensores tiene un pequeño saliente cilíndrico en la parte superior que
+actúa como eje de la polea. Ambos tensores tienen un agujero pasante en su interior. Uno de ellos tiene el alojamiento de la cabeza del tornillo de métrica 3, mientras que el otro tiene un alojamiento para una tuerca de la misma métrica.
+El ajuste de los tensores en el montaje se realiza girando el tornillo con la llave allen a través del orificio existente en la pieza del cuerpo A de la segunda articulación. El giro del tornillo de los tensores provoca que éstos se aproximen, tensando la correa que desliza por el interior de las poleas solidarias a cada tensor.
+
+Las poleas están diseñadas para que la correa pueda deslizar por su superficie. Poseen un agujero pasante a través del cual se introduce el eje y alojamiento para dos rodamientos con valona modelo MF84ZZ.
