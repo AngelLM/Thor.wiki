@@ -42,12 +42,12 @@ La función de esta pieza es conectar el plato de engranajes a la pieza del cuer
 
 Su diseño permite que la parte inferior de la pieza encaje en el anillo interior del rodamiento. El anclaje con la pieza del plato de engranajes se realiza utilizando tres tornillos de métrica 3, que se insertan por los agujeros pasantes de esta pieza, quedando alojados dentro de ésta gracias al rebaje de la parte superior del agujero. Para anclar la pieza del cuerpo a ésta, se han diseñado cuatro puntos de anclaje en forma de salientes. Cada uno de los salientes cuenta con un alojamiento para una tuerca de métrica 3 y un agujero pasante de 3 mm de diámetro.
 
+## Cuerpo de la articulación
+El cuerpo de la primera articulación tiene la función de alojar los motores de la segunda y tercera articulación, así como definir el eje de giro de la segunda articulación.
+
 | Vista Perspectiva 1       | Vista Perspectiva 2           |
 | ------------- | ------------- |
 | ![Art1Body - General View 1](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art1Body-transp.png)      | ![Art1Body - General View 2](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art1Body-transp2.png)   |
-
-## Cuerpo de la articulación
-El cuerpo de la primera articulación tiene la función de alojar los motores de la segunda y tercera articulación, así como definir el eje de giro de la segunda articulación.
 
 Esta pieza se ancla a la anterior haciendo coincidir la geometría de los anclajes con la geometría interior de la pieza e introduciendo 4 tornillos de métrica 3 en los agujeros pasantes dispuestos para ello. 
 En uno de los laterales se anclan los motores, para ello existen ocho agujeros pasantes de 3 mm de diámetro para el paso de los tornillos de métrica 3 y 2 agujeros pasantes de 24 mm de diámetro para el paso de los ejes de los motores. Además, para poder insertar el motor de la segunda articulación se han realizado unos recortes en la pieza para que éste pueda ser montado sin complicaciones. 
