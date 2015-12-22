@@ -45,9 +45,9 @@ La cara superior de la pieza cuenta con cuatro agujeros pasantes, que se utiliza
 ## Anillo exterior del rodamiento
 La función de esta pieza es la de guiar las esferas del rodamiento y establecer varios puntos de anclaje para el conjunto.
 
-| Vista Perspectiva        | Vista Perfil           |
+| Vista Perspectiva        | Vista Planta           |
 | ------------- | ------------- |
-| ![Art4OutterBearing - General View](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art4OutterBearing-general.png)      | ![Art4OutterBearing - Side View](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art4OutterBearing-side.png)   |
+| ![Art4OutterBearing - General View](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art4OutterBearing-general.png)      | ![Art4OutterBearing - Bot View](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art4OutterBearing-bot.png)   |
 
 El diseño de esta pieza se ha hecho de manera similar a la parte superior de la pieza anterior.
 Para diseñar el rodamiento se ha partido de un cilindro y se le ha restado un toroide.
