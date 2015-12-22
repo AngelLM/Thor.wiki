@@ -11,7 +11,7 @@ Esta articulación realiza un movimiento axial. El conjunto se compone de trece 
 * [Piñón del motor](https://github.com/bqlabs/Thor/wiki/Articulation-2#piñón-del-motor)
 * [Tensores y poleas](https://github.com/bqlabs/Thor/wiki/Articulation-2#tensores-y-poleas)
 
-![Articulation 1 - General view](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art1-general.png)
+![Articulation 2 - General view](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art2-general.png)
 
 ## Cuerpo A
 Esta pieza es la que recibe el movimiento del motor de la segunda articulación. Su función es alojar la correa que transmite el movimiento del motor de la tercera articulación, servir de tensor para ella y, junto al cuerpo B, establecer los puntos de apoyo para el eje de la tercera articulación.
