@@ -27,7 +27,7 @@ de la tercera articulación
 
 | Vista Perspectiva        | Vista Perfil           |
 | ------------- | ------------- |
-| ![Art3BodyPulley - General View](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art3Pulley-general.png)      | ![Art3BodyPulley - Side View](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art3Pulley.png)   |
+| ![Art3BodyPulley - General View](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art3Pulley-general.png)      | ![Art3BodyPulley - Side View](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art3Pulley-side.png)   |
 
 Como el giro máximo que puede realizar esta articulación es de 180º se ha ideado un sistema de transmisión que permite el uso de una correa abierta. Utilizar una correa abierta en lugar de una cerrada supone ventajas económicas y facilita el montaje.
 La polea se ha diseñado para que tenga el mayor diámetro posible, con el fin de conseguir la mayor relación de transmisión posible.
