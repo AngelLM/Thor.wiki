@@ -69,7 +69,7 @@ Esta pieza aloja los motores de la quinta y sexta articulación y establece los 
 
 | Vista Perspectiva        | Vista Planta           |
 | ------------- | ------------- |
-| ![Art4Body - General View](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art4BodyBot-general.png)      | ![Art4Body - Bot View](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art4Body-bot.png)   |
+| ![Art4BodyTop - General View](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art4BodyTop-general.png)      | ![Art4BodyTop - Bot View](https://github.com/bqlabs/Thor/blob/developer/doc/images/Art4BodyTop-bot.png)   |
 
 En la parte inferior de la pieza, en los laterales cuenta con cuatro agujeros pasantes de 3 mm de diámetro con un rebaje en la parte exterior para alojar las cabezas cilíndricas de los tornillos de métrica 3. Estos agujeros permiten el anclaje de esta pieza a la del acople.
 En la parte interior de la pieza se han diseñado dos guías de cola de milano, destinadas a guiar las piezas que sujetarán los motores de la quinta y sexta articulación. Se ha decidido sujetarlos de esta manera para permitir tensar las correas sin necesidad de tensores adicionales.
