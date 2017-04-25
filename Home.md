@@ -1,11 +1,14 @@
-# Thor
-
-![Thor 3D Model](https://github.com/bqlabs/Thor/blob/developer/gallery/Thor3D.png?raw=true)
-
-**Thor** is an Open Source, printable and 6 DOF robotic arm.
-
-**Thor** es un brazo robótico de 6 grados de libertad, Open Source e imprimible.
+# Welcome to the Thor wiki!
 
 
 
+![Thor 3D Model](https://github.com/AngelLM/Thor/blob/developer/doc/wiki/ThorLogowiki.png?raw=true)
+---
 
+Welcome to the Thor wiki. Here you will find:
+* [FAQ]()
+* [List of Thor Builders]()
+* [Where-to-buy list]()
+* More coming soon...
+
+Feel free to contribute to this wiki! 
