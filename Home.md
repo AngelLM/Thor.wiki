@@ -6,9 +6,9 @@
 ---
 
 Welcome to the Thor wiki. Here you will find:
-* [FAQ]()
-* [List of Thor Builders]()
-* [Where-to-buy list]()
+* [FAQ](https://github.com/AngelLM/Thor/wiki/FAQ)
+* [List of Thor Builders](https://github.com/AngelLM/Thor/wiki/List-of-Thor-Builders)
+* [Where-to-buy list](https://github.com/AngelLM/Thor/wiki/Component-list)
 * More coming soon...
 
 Feel free to contribute to this wiki! 
