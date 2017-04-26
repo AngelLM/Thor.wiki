@@ -1,4 +1,3 @@
-# Thor GRBL
 Thor GRBL is a modification made from [GRBL](https://github.com/grbl/grbl) to allow the control of 8 stepper motors simultaneously.
 
 ## Getting Thor GRBL
