@@ -85,23 +85,23 @@
 1   | Bus Wire | 2x36
 
 ### Control PCB V2 (current version)
-\#   | Part | Description
-:--- | :--- | :----------
-1   | PCB | -
-8   | A4988 Stepper Motor Driver | -
-8   | 100uF Capacitor | 16V SMD 1206
-8   | 100kΩ Resistor | SMD 1206 
-8   | 10kΩ Resistor | SMD 1206 
-3   | 220Ω Resistor | SMD 1206 
-3   | LED | SMD 1206
-1   | 1N4004 Diode | THT
-1   | MF-R700 Fuse | -
-169 | Male Pins | -
-2   | PCB Terminal Block | 1x2
-128 | Female Pins | -
-24  | Jumpers | -
-2   | Fan | 40mm
-1   | Bus Wire | 2x36
+\#   | Part | Reference | Description
+:--- | :--- | :--- | :----------
+1   | PCB | - | -
+8   | A4988 Stepper Motor Driver | - | -
+8   | 100uF Capacitor | C1, C2, C3, C4, C5, C6, C7, C8 | 16V SMD 1206
+8   | 100kΩ Resistor | R9, R10, R11, R12, R13, R14, R15, R16 | SMD 1206 
+8   | 10kΩ Resistor | R1, R2, R3, R4, R5, R6, R7, R8| SMD 1206 
+3   | 560Ω Resistor | RLED1, RLED2, RLED3 | SMD 1206 
+3   | LED | DLED1, DLED2, DLED3 | SMD 1206
+1   | 1N4004 Diode | D1 | THT
+1   | MF-R700 Fuse | F1 | THT
+169 | Male Pins | PM, PS, PT, PA, PDIG| THT
+2   | PCB Terminal Block | POWERPIN1, SW1 | 1x2 THT
+128 | Female Pins | U1, U2, U3, U4, U5, U6, U7, U8 | -
+24  | Jumpers | - | -
+2   | Fan | - | 40mm
+1   | Bus Wire | - | 2x36
 
 ### Sensor PCBs
 \#   | Part | Description
