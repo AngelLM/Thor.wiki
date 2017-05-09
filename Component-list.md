@@ -25,9 +25,9 @@
 ## Bearings
 \#   | Type 
 :--- | :---
-1  | 16014zz Bearing
-11 | 625ZZ Bearing
-2  | MF84ZZ Bearing
+1  | 16014zz |[Thingiverse (3D printed)](http://www.thingiverse.com/thing:2194668), [Createc3D](https://createc3d.com/shop/es/rodamientos-y-acoples/337-comprar-rodamiento-16014zz-16014-2rs-precio-oferta.html)
+11 | 625ZZ Bearing | [RobotDigg](Bearinghttp://www.robotdigg.com/product/63/625ZZ-Ball-Bearing
+2  | MF84ZZ Bearing  | 
 
 ## Rods
 \#   | Length (mm) | Diameter (mm)
