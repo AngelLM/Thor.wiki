@@ -14,6 +14,6 @@ Builder | Project State
 [Bricolabs](https://groups.google.com/forum/#!topic/thor-opensource-3d-printable-robotic-arm/sKvLtJVzP-s) | In progress
 [Wilmer Gaona](https://groups.google.com/forum/#!topic/thor-opensource-3d-printable-robotic-arm/FDOUjNPFvQQ) | In progress
 [UTA Senior Design Team](http://www.uta.edu/engineering/community/k12-outreach.php) | In progress
-[Boone Adkins](https://github.com/b-adkins) | In pieces
+[Boone Adkins](https://github.com/b-adkins) | In progress
 
 If you are making your own Thor or already did, do not hesitate on edit this page and include yourself as a Thor Builder!
