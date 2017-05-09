@@ -17,10 +17,10 @@
 1 | GT2 Open Belt   | 1m | [RobotDigg](http://www.robotdigg.com/product/10/Open-Ended-6mm-Width-GT2-Belt), [RepRapWorld](https://reprapworld.com/products/linear_motion/timing_belt_1m_x_5mm_2_5mm_pitch_t2_5/)
 
 ### Pulleys
-\#   | Type | Number of Teeth
-:--- | :--- | :--------------
-3 | GT2 Pulley | 20
-2 | GT2 Pulley | 40
+\#   | Type | Number of Teeth | Shops |
+:--- | :--- | :-------------- | :--- |
+3 | GT2 Pulley | 20  | [RobotDigg](http://www.robotdigg.com/product/145/UM-GT2-Pulley-20-Tooth-5mm-or-6mm-Bore)
+2 | GT2 Pulley | 40  | [RobotDigg](http://www.robotdigg.com/product/116/2gt-pulley-40-tooth-5mm-bore)
 
 ## Bearings
 \#   | Type 
