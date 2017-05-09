@@ -19,13 +19,15 @@ The total cost of components is around 350€. It is understood that you have ac
 The total printing time is around 200 hours. Once printed, the assembly takes 6 hours more or less.
 
 **What are the components used in this project?**  
-Here is a [list of materials](https://github.com/AngelLM/Thor/blob/developer/ListOfMaterials.md) where you will find every component used in this project.
+Here is a [list of materials](https://github.com/AngelLM/Thor/wiki/Component-list) where you will find every component used in this project.
 
 **Where can I buy the components?**  
-As most components I have used are also used to build 3D printers, you would find many of them in those kind of stores.
+As most components I have used are also used to build 3D printers, you would find many of them in those kind of stores. In [this wiki page](https://github.com/AngelLM/Thor/wiki/Component-list) you'll find a recopilation of links made by the community.
 
 **Where can I buy a kit?**  
-Currently I don't know anyone who sells a Thor kit. I'm not selling kits because the printing time is such that it would be very expensive.
+If you don't have a 3D printer and you want to build a Thor anyway, there are alternatives.
+The owner of [BitFab.io](http://bitfab.io) gave me a nice budget, do not hesitate to contact him if you want a kit! 
+Currently I don't know anyone who sells a Thor electronics kit.
 
 **What 3D printer do I need to print it?**  
 A printing area of 200x200mm is enough to print all parts. If you want to print the Art2Body pieces in one single piece, instead of printing the split ones, you will need a 200x300mm printer area.
