@@ -3,11 +3,11 @@
 * 4x Kg of filament
 
 ## Stepper Motors
-\#   | Type | Length | Holding Torque | Etc.
-:--- | :--- | :----- | :------------- | :---
-2 | Nema 17 | 40mm | 39.22 N.cm
-3 | Nema 17 | 34mm | 121.2 N.cm | 5:1 mechanical reduction
-2 | Nema 17 | 34mm | 21.57 N.cm
+\#   | Type | Length | Holding Torque | Etc. | Shops
+:--- | :--- | :----- | :------------- | :--- | :--- 
+2 | Nema 17 | 40mm | 39.22 N.cm | [StepperOnline](http://www.omc-stepperonline.com/nema-17-bipolar-stepper-12v-04a-40ncm567ozin-17hs150404s-p-14.html)
+3 | Nema 17 | 34mm | 121.2 N.cm | 5:1 mechanical reduction | [StepperOnline](http://www.omc-stepperonline.com/gear-ratio-51-planetary-gearbox-with-nema-17-stepper-motor-17hs130404spg5-p-140.html)
+2 | Nema 17 | 34mm | 21.57 N.cm | [StepperOnline](http://www.omc-stepperonline.com/nema-17-stepper-motor-34mm-12v-04a-26ncm37ozin-17hs130404s-p-166.html)
 
 ## Belts & Pulleys
 ### Belts
