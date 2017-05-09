@@ -26,7 +26,7 @@ As most components I have used are also used to build 3D printers, you would fin
 
 **Where can I buy a kit?**  
 If you don't have a 3D printer and you want to build a Thor anyway, there are alternatives.
-The owner of [BitFab.io](http://bitfab.io) gave me a nice budget, do not hesitate to contact him if you want a kit! 
+The owner of [bitfab.io](http://bitfab.io) gave me a nice budget, do not hesitate to contact him if you want a kit! 
 Currently I don't know anyone who sells a Thor electronics kit.
 
 **What 3D printer do I need to print it?**  
