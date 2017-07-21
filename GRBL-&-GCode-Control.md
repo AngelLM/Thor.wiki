@@ -2,7 +2,7 @@
 
 ## Compiling and Uploading GRBL to the Arduino Mega board.
 It's suggested to follow this links of the official GRBL wiki to learn how to generate the .hex file and then how to flash it into the Arduino Mega.
-* [How to compile GRBL](https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Fgrbl%2Fgrbl%2Fwiki%2FCompiling-Grbl&sa=D&sntz=1&usg=AFQjCNGeibdYowUq-jCIAAN3s4QzNdUZUQ)   
+* [How to compile GRBL](https://github.com/grbl/grbl/wiki/Compiling-Grbl)   
 * [How to flash GRBL](https://github.com/grbl/grbl/wiki/Flashing-Grbl-to-an-Arduino)
 
 If you want to modify the firmware's code, first modify it using your favorite text editor then compile it and then flash it to the board.                     
