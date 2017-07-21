@@ -1,8 +1,11 @@
 # GRBL & GCode Control
 
 ## Compiling and Uploading GRBL to the Arduino Mega board.
+It's suggested to follow this links of the official GRBL wiki to learn how to generate the .hex file and then how to flash it into the Arduino Mega.
+* [How to compile GRBL](https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Fgrbl%2Fgrbl%2Fwiki%2FCompiling-Grbl&sa=D&sntz=1&usg=AFQjCNGeibdYowUq-jCIAAN3s4QzNdUZUQ)   
+* [How to flash GRBL](https://github.com/grbl/grbl/wiki/Flashing-Grbl-to-an-Arduino)
 
-It's suggested to follow this links of the official GRBL wiki to learn how to generate the .hex file and then how to flash it into the Arduino Mega.                        
+If you want to modify the firmware's code, first modify it using your favorite text editor then compile it and then flash it to the board.                     
 
 ## Controlling Thor via Gcode                        
  [Universal GCode Sender](https://github.com/winder/Universal-G-Code-Sender) can be used to send the GCodes to the board.
