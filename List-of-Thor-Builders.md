@@ -4,6 +4,7 @@ Builder | Project State
 :--- | :---
 [Ángel LM](https://hackaday.io/project/12989-thor) | Assembled & Operational
 [Navi Chan](https://hackaday.io/navichan) | Assembled & Operational
+[Jamie7162](https://www.thingiverse.com/make:364525) | Assembled & Operational
 [William Le Ferrand](https://groups.google.com/forum/#!topic/thor-opensource-3d-printable-robotic-arm/xrR8ILnFSqo) | Assembled
 [Danny VdH](https://hackaday.io/project/16665-thor-robot-with-addons-and-gui) | In progress
 [Olaf Baeyens](https://hackaday.io/project/16483-building-the-thor-robot) | In progress
@@ -15,5 +16,8 @@ Builder | Project State
 [Wilmer Gaona](https://groups.google.com/forum/#!topic/thor-opensource-3d-printable-robotic-arm/FDOUjNPFvQQ) | In progress
 [UTA Senior Design Team](http://www.uta.edu/engineering/community/k12-outreach.php) | In progress
 [Boone Adkins](https://github.com/b-adkins) | In progress
+[UTA Senior Design Team](http://www.uta.edu/engineering/community/k12-outreach.php) | In progress
+[Burcu Köse](https://groups.google.com/forum/#!topic/thor-opensource-3d-printable-robotic-arm/xVQfiLal3h4) | In progress
+
 
 If you are making your own Thor or already did, do not hesitate on edit this page and include yourself as a Thor Builder!
