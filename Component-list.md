@@ -104,12 +104,12 @@
 1   | Bus Wire 2x36| - | Optional
 
 ### Sensor PCBs
-\#   | Part | Description
-:--- | :--- | :----------
-4  | Copper Plate | 36mm x 16mm
-12 | Male angled pin | -
-4  | 10kΩ Resistor | -
-4  | 220Ω Resistor | -
-4  | Optocoupler | -
-1  | 3m of wire | -
-5  | 3 Wire connectors | Female-Female
+\#   | Part | Description | Shops
+:--- | :--- | :---------- | :---
+4  | Copper Plate | 36mm x 16mm | -
+12 | Male angled pin | - | -
+4  | 10kΩ Resistor | THT | [AliExpress](https://www.aliexpress.com/item/Best-Price-100pcs-resistor-pack-10k-ohm-1-4W-10k-Metal-Film-Resistor-10kohm-0-25W/32524294076.html)
+4  | 220Ω Resistor | THT | [AliExpress](https://www.aliexpress.com/item/Best-Price-100pcs-resistor-pack-220-ohm-1-4W-220R-Metal-Film-Resistor-220ohm-0-25W/32524293002.html)
+4  | Optocoupler | ITR9608 | [AliExpress](https://www.aliexpress.com/item/10pcs-ITR9608-ITR-9608-DIP-4-Opto-photo-Interrupter-Optical-Sensor-DIP4-Best-quality-new-Free/32657347266.html)
+1  | 3m of wire | - | -
+5  | 3 Wire connectors | Female-Female | -
