@@ -1,7 +1,3 @@
-# Welcome to the Thor wiki!
-
-
-
 ![Thor 3D Model](https://github.com/AngelLM/Thor/blob/developer/doc/wiki/ThorLogowiki.png?raw=true)
 ---
 
