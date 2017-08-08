@@ -9,6 +9,7 @@ Welcome to the Thor wiki. Here you will find:
 * [FAQ](https://github.com/AngelLM/Thor/wiki/FAQ)
 * [List of Thor Builders](https://github.com/AngelLM/Thor/wiki/List-of-Thor-Builders)
 * [Component list & Where to buy](https://github.com/AngelLM/Thor/wiki/Component-list)
+* [GRBL & GCode-Control](https://github.com/AngelLM/Thor/wiki/GRBL-&-GCode-Control)
 * More coming soon...
 
 Feel free to contribute to this wiki! 
