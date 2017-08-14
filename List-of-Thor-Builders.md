@@ -19,6 +19,6 @@ Builder | Project State
 [Boone Adkins](https://github.com/b-adkins) | In progress
 [UTA Senior Design Team](http://www.uta.edu/engineering/community/k12-outreach.php) | In progress
 [Burcu Köse](https://groups.google.com/forum/#!topic/thor-opensource-3d-printable-robotic-arm/xVQfiLal3h4) | In progress
-
+[Sepio](https://hackaday.io/project/26341-building-the-thor-robot-arm) | In progress
 
 If you are making your own Thor or already did, do not hesitate on edit this page and include yourself as a Thor Builder!
