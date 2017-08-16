@@ -22,7 +22,6 @@ Builder | Project State
 [Sepio](https://hackaday.io/project/26341-building-the-thor-robot-arm) | In progress
 [IoT Design Shop](http://iotdesignshop.com/2017/08/15/thor/) | In progress
 [Leibniz University Hannover](https://groups.google.com/forum/#!topic/thor-opensource-3d-printable-robotic-arm/2UCbLfkxX1c) | In progress
-
 [Andras TOTH] | In progress
 
 If you are making your own Thor or already did, do not hesitate on edit this page and include yourself as a Thor Builder!
