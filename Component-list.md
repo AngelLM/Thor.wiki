@@ -42,10 +42,8 @@
 ### Bolts
 \#   | Size | Length (mm)
 :--- | :--- | :----------
-8  | M2 | 8
-2  | M2 | 10
 6  | M3 | 6
-41 | M3 | 8
+46 | M3 | 8
 1  | M3 | 10
 15 | M3 | 12
 9  | M3 | 16
@@ -61,7 +59,7 @@
 \#   | Size
 :--- | :---
 10 | M2
-83 | M3
+90 | M3
 1  | M5
 
 ## Electronics
@@ -103,7 +101,7 @@
 2   | Fan | - | 40mm | [AliExpress](https://www.aliexpress.com/item/2017-High-Qualirty-12V-2-Pin-40mm-Computer-Cooler-Small-Cooling-Fan-PC-Black-F-Heat/32675038510.html)
 1   | Bus Wire 2x36| - | Optional
 
-### Sensor PCBs
+### Custom Opto-Sensors
 \#   | Part | Description | Shops
 :--- | :--- | :---------- | :---
 4  | Copper Plate | 36mm x 16mm | -
@@ -113,3 +111,8 @@
 4  | Optocoupler | ITR9608 | [AliExpress](https://www.aliexpress.com/item/10pcs-ITR9608-ITR-9608-DIP-4-Opto-photo-Interrupter-Optical-Sensor-DIP4-Best-quality-new-Free/32657347266.html)
 1  | 3m of wire | - | -
 5  | 3 Wire connectors | Female-Female | -
+
+### Commercial Opto-Sensors (current version)
+\#   | Part | Description | Shops
+:--- | :--- | :---------- | :---
+4  | Optical Endstop | - | [AliExpress](https://www.aliexpress.com/item/LERDGE-Optical-Endstop-3D-Printer-Parts-Optical-Switch-Sensor-Photoelectric-Light-Control-Limit-Switch-Module-with/32817734162.html)
