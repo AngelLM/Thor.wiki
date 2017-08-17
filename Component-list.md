@@ -69,19 +69,6 @@
 1 | Micro Endstop | -
 7 | Fans          | 40 x 40 x 10mm (stepper motor cooling)
 
-### Control PCB V1
-\#   | Part | Description
-:--- | :--- | :----------
-1   | Copper Plate | 120mm x 91mm
-7   | A4988 Stepper Motor Driver | -
-7   | 100uF Capacitor | 25V THT
-7   | 10kΩ Resistor | THT
-97  | Male Pins | -
-112 | Female Pins | -
-1   | Barrel Jack Connector | - 
-1   | Fan | 80mm
-1   | Bus Wire | 2x36
-
 ### Control PCB V2 (current version)
 \#   | Part | Reference | Description | Shops
 :--- | :--- | :--- | :---------- | :---
@@ -101,7 +88,25 @@
 2   | Fan | - | 40mm | [AliExpress](https://www.aliexpress.com/item/2017-High-Qualirty-12V-2-Pin-40mm-Computer-Cooler-Small-Cooling-Fan-PC-Black-F-Heat/32675038510.html)
 1   | Bus Wire 2x36| - | Optional
 
-### Custom Opto-Sensors
+### Commercial Opto-Sensors (current version)
+\#   | Part | Description | Shops
+:--- | :--- | :---------- | :---
+4  | Optical Endstop | - | [AliExpress](https://www.aliexpress.com/item/LERDGE-Optical-Endstop-3D-Printer-Parts-Optical-Switch-Sensor-Photoelectric-Light-Control-Limit-Switch-Module-with/32817734162.html)
+
+### Control PCB V1 (deprecated)
+\#   | Part | Description
+:--- | :--- | :----------
+1   | Copper Plate | 120mm x 91mm
+7   | A4988 Stepper Motor Driver | -
+7   | 100uF Capacitor | 25V THT
+7   | 10kΩ Resistor | THT
+97  | Male Pins | -
+112 | Female Pins | -
+1   | Barrel Jack Connector | - 
+1   | Fan | 80mm
+1   | Bus Wire | 2x36
+
+### Custom Opto-Sensors (deprecated)
 \#   | Part | Description | Shops
 :--- | :--- | :---------- | :---
 4  | Copper Plate | 36mm x 16mm | -
@@ -111,8 +116,3 @@
 4  | Optocoupler | ITR9608 | [AliExpress](https://www.aliexpress.com/item/10pcs-ITR9608-ITR-9608-DIP-4-Opto-photo-Interrupter-Optical-Sensor-DIP4-Best-quality-new-Free/32657347266.html)
 1  | 3m of wire | - | -
 5  | 3 Wire connectors | Female-Female | -
-
-### Commercial Opto-Sensors (current version)
-\#   | Part | Description | Shops
-:--- | :--- | :---------- | :---
-4  | Optical Endstop | - | [AliExpress](https://www.aliexpress.com/item/LERDGE-Optical-Endstop-3D-Printer-Parts-Optical-Switch-Sensor-Photoelectric-Light-Control-Limit-Switch-Module-with/32817734162.html)
