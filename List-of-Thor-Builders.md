@@ -23,5 +23,6 @@ Builder | Project State
 [IoT Design Shop](http://iotdesignshop.com/2017/08/15/thor/) | In progress
 [Leibniz University Hannover](https://groups.google.com/forum/#!topic/thor-opensource-3d-printable-robotic-arm/2UCbLfkxX1c) | In progress
 Andras TOTH | In progress
+[Juanbe](https://twitter.com/juanbebg) | In progress
 
 If you are making your own Thor or already did, do not hesitate on edit this page and include yourself as a Thor Builder!
