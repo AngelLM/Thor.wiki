@@ -6,6 +6,7 @@ Builder | Project State
 [Navi Chan](https://hackaday.io/navichan) | Assembled & Operational
 [AnetA24U](https://www.thingiverse.com/make:339089) | Assembled & Operational
 [Jamie7162](https://www.thingiverse.com/make:364525) | Assembled & Operational
+[Martin Barr]() | Assembled & Operational
 [William Le Ferrand](https://groups.google.com/forum/#!topic/thor-opensource-3d-printable-robotic-arm/xrR8ILnFSqo) | Assembled
 [Danny VdH](https://hackaday.io/project/16665-thor-robot-with-addons-and-gui) | In progress
 [Olaf Baeyens](https://hackaday.io/project/16483-building-the-thor-robot) | In progress
