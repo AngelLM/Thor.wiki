@@ -57,11 +57,11 @@
 1  | M5 | 18
 
 ### Nuts
-\#   | Size
-:--- | :---
-2 | M2
-90 | M3
-1  | M5
+\#   | Size | Etc
+:--- | :--- | :---
+2 | M2 | -
+90 | M3 | -
+1  | M5 | Self-Locking Nut
 
 ## Electronics
 \#   | Part | Description
