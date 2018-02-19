@@ -27,4 +27,5 @@ Andras TOTH | In progress
 [Juanbe](https://twitter.com/juanbebg) | In progress
 Victor.kira | In progress
 Drew Rogge | In progress
+[Marko](https://hackaday.io/project/57842-buildind-of-thor | In progress
 If you are making your own Thor or already did, do not hesitate on edit this page and include yourself as a Thor Builder!
