@@ -3,11 +3,11 @@
 * 4x Kg of filament
 
 ## Stepper Motors
-\#   | Type | Length | Holding Torque | Etc. | Shops
-:--- | :--- | :----- | :------------- | :--- | :--- 
-1 | Nema 17 | 40mm | 39.22 N.cm |  | [StepperOnline](http://www.omc-stepperonline.com/nema-17-bipolar-stepper-12v-04a-40ncm567ozin-17hs150404s-p-14.html), [AliExpress](https://www.aliexpress.com/item/CE-certification-1pcs-4-lead-Nema17-Stepper-Motor-42-motor-Nema-17-motor-42BYGH-1-7A/32377416566.html)
-3 | Nema 17 | 34mm | 121.2 N.cm | 5:1 mechanical reduction | [StepperOnline](http://www.omc-stepperonline.com/gear-ratio-51-planetary-gearbox-with-nema-17-stepper-motor-17hs130404spg5-p-140.html), [AliExpress](https://www.aliexpress.com/item/Gear-ratio-5-1-Planetary-Gearbox-stepper-motor-Nema-17-Planetary-Gearbox-3d-printer-motor-17HS13/32526832642.html)
-3 | Nema 17 | 34mm | 21.57 N.cm |  | [StepperOnline](http://www.omc-stepperonline.com/nema-17-stepper-motor-34mm-12v-04a-26ncm37ozin-17hs130404s-p-166.html), [AliExpress](https://www.aliexpress.com/item/High-Quality-New-Nema-17-Stepper-Motor-bipolar-4-leads-34mm-12V-0-4A-26Ncm-36/32710198666.html)
+\#   | Type | Length | Holding Torque | Etc. | Shops | Location
+:--- | :--- | :----- | :------------- | :--- | :--- | :--- 
+1 | Nema 17 | 40mm | 39.22 N.cm |  | [StepperOnline](http://www.omc-stepperonline.com/nema-17-bipolar-stepper-12v-04a-40ncm567ozin-17hs150404s-p-14.html), [AliExpress](https://www.aliexpress.com/item/CE-certification-1pcs-4-lead-Nema17-Stepper-Motor-42-motor-Nema-17-motor-42BYGH-1-7A/32377416566.html) | Articulation 1
+3 | Nema 17 | 34mm | 121.2 N.cm | 5:1 mechanical reduction | [StepperOnline](http://www.omc-stepperonline.com/gear-ratio-51-planetary-gearbox-with-nema-17-stepper-motor-17hs130404spg5-p-140.html), [AliExpress](https://www.aliexpress.com/item/Gear-ratio-5-1-Planetary-Gearbox-stepper-motor-Nema-17-Planetary-Gearbox-3d-printer-motor-17HS13/32526832642.html) | Articulation 2 & 3
+3 | Nema 17 | 34mm | 21.57 N.cm |  | [StepperOnline](http://www.omc-stepperonline.com/nema-17-stepper-motor-34mm-12v-04a-26ncm37ozin-17hs130404s-p-166.html), [AliExpress](https://www.aliexpress.com/item/High-Quality-New-Nema-17-Stepper-Motor-bipolar-4-leads-34mm-12V-0-4A-26Ncm-36/32710198666.html) | Articulation 4, 5 & 6
 
 ## Belts & Pulleys
 ### Belts
