@@ -11,10 +11,10 @@
 
 ## Belts & Pulleys
 ### Belts
-\#   | Type | Length  | Shops
-:--- | :--- | :----- | :---
-2 | GT2 Closed Belt | 208mm (104 teeth) | [RobotDigg](https://www.robotdigg.com/product/281/208mm-104-tooth-2GT-closed-loop-belt)
-1 | GT2 Open Belt   | 1m | [RobotDigg](http://www.robotdigg.com/product/10/Open-Ended-6mm-Width-GT2-Belt), [RepRapWorld](https://reprapworld.com/products/linear_motion/timing_belt_1m_x_5mm_2_5mm_pitch_t2_5/)
+\#   | Type | Length  | Width  | Shops
+:--- | :--- | :----- | :--- | :---
+2 | GT2 Closed Belt | 208mm (104 teeth) | 6mm | [RobotDigg](https://www.robotdigg.com/product/281/208mm-104-tooth-2GT-closed-loop-belt)
+1 | GT2 Open Belt   | 1m | 6mm | [RobotDigg](http://www.robotdigg.com/product/10/Open-Ended-6mm-Width-GT2-Belt), [RepRapWorld](https://reprapworld.com/products/linear_motion/timing_belt_1m_x_5mm_2_5mm_pitch_t2_5/)
 
 ### Pulleys
 \#   | Type | Number of Teeth | Shops |
