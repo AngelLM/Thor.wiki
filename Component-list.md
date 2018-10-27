@@ -82,7 +82,7 @@
 3   | LED | DLED1, DLED2, DLED3 | SMD 1206 | [AliExpress](http://aliexpress.com/item/100pcs-lot-1206-SMD-LED-light-Package-LED-Package-Red-White-Green-Blue-Yellow-1206-led/32668226209.html), [RS](http://es.rs-online.com/web/p/led-visibles/8886095/)
 1   | 1N4004 Diode | D1 | THT | [RS](http://es.rs-online.com/web/p/diodos-schottky-y-rectificadores/6289029/)
 1   | MF-R700 Fuse | F1 | THT | [RS](http://es.rs-online.com/web/p/fusibles-con-pines-de-conexion-rearmables/6478645/)
-169 | Male Pins | PM, PS, PT, PA, PDIG | THT | [AliExpress](aliexpress.com/item/1-lot-10pcs-1x40-Pin-2-54mm-Single-Row-Female-10pcs-1x40-Male-Pin-Header-connector/32270625162.html)
+169 | Male Pins | PM, PS, PT, PA, PDIG | THT | [AliExpress](http://aliexpress.com/item/1-lot-10pcs-1x40-Pin-2-54mm-Single-Row-Female-10pcs-1x40-Male-Pin-Header-connector/32270625162.html)
 2   | PCB Terminal Block | POWERPIN1, SW1 | 1x2 THT | [AliExpress](http://aliexpress.com/store/product/20pcs-KF301-2P-2-Pin-Plug-in-Screw-Terminal-Block-Contor-5-08mm-Pitch/1252082_32704901842.html), [RS](http://es.rs-online.com/web/p/bloques-terminales-para-pcb/4258720)
 128 | Female Pins | U1, U2, U3, U4, U5, U6, U7, U8 | - | [AliExpress](http://aliexpress.com/item/1-lot-10pcs-1x40-Pin-2-54mm-Single-Row-Female-10pcs-1x40-Male-Pin-Header-connector/32270625162.html)
 24  | Jumpers | - | - | [AliExpress](http://aliexpress.com/store/product/200pcs-Pin-Header-Jumper-blocks-Connector-2-54-mm-for-3-1-2-Hard-Disk-Drive/323553_32760056241.html)
