@@ -5,9 +5,9 @@
 ## Stepper Motors
 \#   | Type | Length | Holding Torque | Etc. | Shops | Location
 :--- | :--- | :----- | :------------- | :--- | :--- | :---
-1 | Nema 17 | 40mm | 39.22 N.cm |  | [StepperOnline](http://www.omc-stepperonline.com/nema-17-bipolar-stepper-12v-04a-40ncm567ozin-17hs150404s-p-14.html), [Aliexpress](http://s.click.aliexpress.com/e/cmNwcHF6) | Articulation 1
-3 | Nema 17 | 34mm | 121.2 N.cm | 5:1 mechanical reduction | [StepperOnline](http://www.omc-stepperonline.com/gear-ratio-51-planetary-gearbox-with-nema-17-stepper-motor-17hs130404spg5-p-140.html), [Aliexpress](http://s.click.aliexpress.com/e/ckVr9bMk) | Articulation 2 & 3
-3 | Nema 17 | 34mm | 21.57 N.cm |  | [StepperOnline](http://www.omc-stepperonline.com/nema-17-stepper-motor-34mm-12v-04a-26ncm37ozin-17hs130404s-p-166.html), [Aliexpress](http://s.click.aliexpress.com/e/bmWojdE0) | Articulation 4, 5 & 6
+1 | Nema 17 | 40mm | 39.22 N.cm |  | [StepperOnline](http://www.omc-stepperonline.com/nema-17-bipolar-stepper-12v-04a-40ncm567ozin-17hs150404s-p-14.html?tracking=5c5b1e7294397), [Aliexpress](http://s.click.aliexpress.com/e/cmNwcHF6) | Articulation 1
+3 | Nema 17 | 34mm | 121.2 N.cm | 5:1 mechanical reduction | [StepperOnline](http://www.omc-stepperonline.com/gear-ratio-51-planetary-gearbox-with-nema-17-stepper-motor-17hs130404spg5-p-140.html?tracking=5c5b1e7294397), [Aliexpress](http://s.click.aliexpress.com/e/ckVr9bMk) | Articulation 2 & 3
+3 | Nema 17 | 34mm | 21.57 N.cm |  | [StepperOnline](http://www.omc-stepperonline.com/nema-17-stepper-motor-34mm-12v-04a-26ncm37ozin-17hs130404s-p-166.html?tracking=5c5b1e7294397), [Aliexpress](http://s.click.aliexpress.com/e/bmWojdE0) | Articulation 4, 5 & 6
 
 ## Belts & Pulleys
 ### Belts
