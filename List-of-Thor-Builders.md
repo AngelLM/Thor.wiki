@@ -35,4 +35,5 @@ Rafael Caballos & his students| In progress
 [Roberto Zanetti - Fablab Turin (RobotSide)](http://fablabtorino.org/) | In progress
 [Lisergio](http://Lisergio.wordpress.com) | In progress
 FabLab TU Darmstadt | In progress
+Zorroh772 Dubna| In progress
 If you are making your own Thor or already did, do not hesitate on edit this page and include yourself as a Thor Builder!
