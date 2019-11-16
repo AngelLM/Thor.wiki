@@ -37,5 +37,6 @@ Rafael Caballos & his students| In progress
 FabLab TU Darmstadt | In progress
 Zorroh772 Dubna| In progress
 [XebaX](https://www.instagram.com/sirsebastianlopez/) | In progress
+[bullestock] | In progress
 If you are making your own Thor or already did, do not hesitate on edit this page and include yourself as a Thor Builder!
 dunroving. New build started.
