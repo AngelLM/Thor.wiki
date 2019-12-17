@@ -38,5 +38,9 @@ FabLab TU Darmstadt | In progress
 Zorroh772 Dubna| In progress
 [XebaX](https://www.instagram.com/sirsebastianlopez/) | In progress
 [Torsten Martinsen](https://github.com/bullestock/) | In progress
+[Mehrzad Esmaeili Charkhab](https://github.com/Mehrzad-Esmaeili) - [LinkedIn](https://www.linkedin.com/in/mehrzad-esmaeili-charkhab-41a3ba173/) - [IDAC - Iranian Digital Architecture club](https://instagram.com/iraniandigitalarchitrctureclub?igshid=1s4dlyrecmhk2) | In progress
+Navid Forough - [IDAC - Iranian Digital Architecture club](https://instagram.com/iraniandigitalarchitrctureclub?igshid=1s4dlyrecmhk2) | In progress
+Faezeh Mansour Khaki - [IDAC - Iranian Digital Architecture club](https://instagram.com/iraniandigitalarchitrctureclub?igshid=1s4dlyrecmhk2) | In progress
+Melika Motaghipour - [IDAC - Iranian Digital Architecture club](https://instagram.com/iraniandigitalarchitrctureclub?igshid=1s4dlyrecmhk2) | In progress
 If you are making your own Thor or already did, do not hesitate on edit this page and include yourself as a Thor Builder!
 dunroving. New build started.
