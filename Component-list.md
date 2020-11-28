@@ -28,7 +28,7 @@
 1  | 16014zz |[Aliexpress](http://s.click.aliexpress.com/e/MpTG1Nm), [Thingiverse (3D printed)](http://www.thingiverse.com/thing:2194668)
 11 | 625ZZ Bearing | [Aliexpress](http://s.click.aliexpress.com/e/cNdyOMNS), [RobotDigg](http://www.robotdigg.com/product/63/625ZZ-Ball-Bearing)
 2  | MF84ZZ Bearing  | [Aliexpress](http://s.click.aliexpress.com/e/NcnPXtW)
-?  | Airsoft ball 6 mm | 
+?  | Plastic or metal balls 6 mm | [Aliexpress](https://s.click.aliexpress.com/e/_ATVcgw) 
 
 ## Rods
 \#   | Length (mm) | Diameter (mm)
