@@ -7,7 +7,7 @@
 :--- | :--- | :----- | :------------- | :--- | :--- | :---
 1 | Nema 17 | 40mm | 39.22 N.cm |  | [StepperOnline](https://www.omc-stepperonline.com/hybrid-stepper-motor/nema-17-bipolar-18deg-40ncm-566ozin-04a-12v-42x42x39mm-4-wires-17hs15-0404s.html?tracking=5c5b1e7294397), [Aliexpress](http://s.click.aliexpress.com/e/cmNwcHF6) | Articulation 1
 3 | Nema 17 | 34mm | 121.2 N.cm | 5:1 mechanical reduction | [StepperOnline](https://www.omc-stepperonline.com/geared-stepper-motor/nema-17-stepper-motor-bipolar-l33mm-w-gear-raio-51-planetary-gearbox-17hs13-0404s-pg5.html?tracking=5c5b1e7294397), [Aliexpress](http://s.click.aliexpress.com/e/ckVr9bMk) | Articulation 2 & 3
-3 | Nema 17 | 34mm | 21.57 N.cm |  | [StepperOnline](https://www.omc-stepperonline.com/hybrid-stepper-motor/nema-17-bipolar-18deg-26ncm-368ozin-04a-12v-42x42x34mm-4-wires-17hs13-0404s1.html?tracking=5c5b1e7294397), [Aliexpress](http://s.click.aliexpress.com/e/bmWojdE0) | Articulation 4, 5 & 6
+3 | Nema 17 | 34mm | 21.57 N.cm |  | [StepperOnline](https://www.omc-stepperonline.com/nema-17-stepper-motor/nema-17-bipolar-1-8deg-26ncm-36-8oz-in-0-4a-12v-42x42x34mm-4-wires.html?tracking=5c5b1e7294397), [Aliexpress](https://s.click.aliexpress.com/e/_9y0J1o) | Articulation 4, 5 & 6
 
 ## Belts & Pulleys
 ### Belts
