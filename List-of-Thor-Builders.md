@@ -42,5 +42,6 @@ Zorroh772 Dubna| In progress
 Navid Forough - [IDAC - Iranian Digital Architecture club](https://instagram.com/iraniandigitalarchitrctureclub?igshid=1s4dlyrecmhk2) | In progress
 Faezeh Mansour Khaki - [IDAC - Iranian Digital Architecture club](https://instagram.com/iraniandigitalarchitrctureclub?igshid=1s4dlyrecmhk2) | In progress
 Melika Motaghipour - [IDAC - Iranian Digital Architecture club](https://instagram.com/iraniandigitalarchitrctureclub?igshid=1s4dlyrecmhk2) | In progress
+Daniel Wu - | In progress
 If you are making your own Thor or already did, do not hesitate on edit this page and include yourself as a Thor Builder!
 dunroving. New build started.
