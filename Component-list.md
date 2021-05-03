@@ -31,8 +31,8 @@
 ?  | Plastic or metal balls 6 mm | [Aliexpress](https://s.click.aliexpress.com/e/_ATVcgw) 
 
 ## Rods
-\#   | Length (mm) | Diameter (mm)
-:--- | :---------- | :------------
+\#   | Length (mm) | Diameter (mm) | Shops
+:--- | :---------- | :------------ | :---
 2 | 14   | 4 | [Aliexpress](https://s.click.aliexpress.com/e/_A2sbIx)
 1 | 14,5 | 5 | [Aliexpress](https://s.click.aliexpress.com/e/_A2sbIx)
 1 | 32   | 5 | [Aliexpress](https://s.click.aliexpress.com/e/_A2sbIx)
