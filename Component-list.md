@@ -33,11 +33,11 @@
 ## Rods
 \#   | Length (mm) | Diameter (mm)
 :--- | :---------- | :------------
-2 | 14   | 4
-1 | 14,5 | 5
-1 | 32   | 5
-1 | 102  | 5
-1 | 128  | 5
+2 | 14   | 4 | [Aliexpress](https://s.click.aliexpress.com/e/_A2sbIx)
+1 | 14,5 | 5 | [Aliexpress](https://s.click.aliexpress.com/e/_A2sbIx)
+1 | 32   | 5 | [Aliexpress](https://s.click.aliexpress.com/e/_A2sbIx)
+1 | 102  | 5 | [Aliexpress](https://s.click.aliexpress.com/e/_A2sbIx)
+1 | 128  | 5 | [Aliexpress](https://s.click.aliexpress.com/e/_A2sbIx)
 
 ## Bolts & Nuts
 ### Bolts
