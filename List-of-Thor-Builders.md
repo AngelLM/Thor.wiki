@@ -45,5 +45,6 @@ Melika Motaghipour - [IDAC - Iranian Digital Architecture club](https://instagra
 Daniel Wu - | In progress
 Justin Vaughn - | In progress
 [Adam Cotton](https://youtube.com/playlist?list=PLxx4Sr-QzdokHLlNavUoTtG3wJBxx9yw1) | In progress
-If you are making your own Thor or already did, do not hesitate on edit this page and include yourself as a Thor Builder!
 dunroving. New build started.
+[Thijs Zijlstra](https://imgur.com/gallery/gP8x4Xl) | In progress
+If you are making your own Thor or already did, do not hesitate on edit this page and include yourself as a Thor Builder!
