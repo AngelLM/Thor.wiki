@@ -5,7 +5,7 @@
 ## Stepper Motors
 \#   | Type | Length | Holding Torque | Etc. | Shops | Location
 :--- | :--- | :----- | :------------- | :--- | :--- | :---
-1 | Nema 17 | 40mm | 39.22 N.cm |  | [StepperOnline](https://www.omc-stepperonline.com/nema-17-bipolar-1-8deg-40ncm-56-6oz-in-0-4a-12v-42x42x39mm-4-wires.html?tracking=5c5b1e7294397), [Aliexpress](https://s.click.aliexpress.com/e/_9hzWiw) | Articulation 1
+1 | Nema 17 | 40mm | 39.22 N.cm |  | [StepperOnline](https://www.omc-stepperonline.com/nema-17-bipolar-1-8deg-40ncm-56-6oz-in-0-4a-12v-42x42x39mm-4-wires-17hs15-0404s?tracking=5c5b1e7294397), [Aliexpress](https://s.click.aliexpress.com/e/_9hzWiw) | Articulation 1
 3 | Nema 17 | 34mm | 121.2 N.cm | 5:1 mechanical reduction | [StepperOnline](https://www.omc-stepperonline.com/nema-17-stepper-motor-bipolar-l-33mm-w-gear-ratio-5-1-planetary-gearbox-17hs13-0404s-pg5?tracking=5c5b1e7294397), [Aliexpress](https://s.click.aliexpress.com/e/_A8RoJF) | Articulation 2 & 3
 3 | Nema 17 | 34mm | 21.57 N.cm |  | [StepperOnline](https://www.omc-stepperonline.com/nema-17-stepper-motor/nema-17-bipolar-1-8deg-26ncm-36-8oz-in-0-4a-12v-42x42x34mm-4-wires-300mm-length-cable-17hs13-0404s?tracking=5c5b1e7294397), [Aliexpress](https://s.click.aliexpress.com/e/_A7WYTM) | Articulation 4, 5 & 6
 
