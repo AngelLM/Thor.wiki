@@ -46,4 +46,5 @@ Daniel Wu - | In progress
 Justin Vaughn - | In progress
 [Adam Cotton](https://youtube.com/playlist?list=PLxx4Sr-QzdokHLlNavUoTtG3wJBxx9yw1) | In progress
 dunroving. New build started.
+Olive-Garden-Official - | In progress
 If you are making your own Thor or already did, do not hesitate on edit this page and include yourself as a Thor Builder!
