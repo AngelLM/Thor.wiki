@@ -48,4 +48,5 @@ Justin Vaughn - | In progress
 dunroving. New build started.
 Olive-Garden-Official - | In progress
 Salvatore Ippolito | In progress June / 2023
+Stephen Scheidt | In progress October / 2023
 If you are making your own Thor or already did, do not hesitate on edit this page and include yourself as a Thor Builder!
