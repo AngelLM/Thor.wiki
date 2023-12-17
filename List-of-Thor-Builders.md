@@ -42,7 +42,7 @@ Zorroh772 Dubna| In progress
 Navid Forough - [IDAC - Iranian Digital Architecture club](https://instagram.com/iraniandigitalarchitrctureclub?igshid=1s4dlyrecmhk2) | In progress
 Faezeh Mansour Khaki - [IDAC - Iranian Digital Architecture club](https://instagram.com/iraniandigitalarchitrctureclub?igshid=1s4dlyrecmhk2) | In progress
 Melika Motaghipour - [IDAC - Iranian Digital Architecture club](https://instagram.com/iraniandigitalarchitrctureclub?igshid=1s4dlyrecmhk2) | In progress
-Daniel Wu - | In progress
+Daniel Wu - | Assembled, testing Dec 2023
 Justin Vaughn - | In progress
 [Adam Cotton](https://youtube.com/playlist?list=PLxx4Sr-QzdokHLlNavUoTtG3wJBxx9yw1) | In progress
 dunroving. New build started.
