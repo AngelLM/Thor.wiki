@@ -50,4 +50,5 @@ Olive-Garden-Official - | In progress
 Salvatore Ippolito | In progress June / 2023
 Stephen Scheidt | In progress October / 2023
 Sebastian Calcina | In progress November / 2023
+Steven Jones | In progress May / 2025
 If you are making your own Thor or already did, do not hesitate on edit this page and include yourself as a Thor Builder!
